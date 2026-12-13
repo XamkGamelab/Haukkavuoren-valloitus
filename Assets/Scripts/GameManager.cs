@@ -46,7 +46,8 @@ public class GameManager : MonoBehaviour
 
         if (Keyboard.current.escapeKey.wasPressedThisFrame)
         {
-            QuitGame();
+            //QuitGame();
+            ReturnToMainMenu();
         }
     }
 
@@ -73,6 +74,11 @@ public class GameManager : MonoBehaviour
     public void RestartGame()
     {
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+    }
+
+    public void ReturnToMainMenu()
+    {
+        SceneManager.LoadScene("Mainmenu");
     }
 
     public void QuitGame()
